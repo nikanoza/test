@@ -10,6 +10,7 @@ function Header(props: HeaderProps) {
       {props.items.map((elem) => (
         <div>{elem.name}</div>
       ))}
+      jemala
     </header>
   );
 }
